@@ -19,7 +19,7 @@ The image contains no secrets and no source code.
 
 ## Image
 
-`ghcr.io/skumanager/ci-runner-image:<commit sha>`, also tagged `latest`. Pin the commit sha in your
+`ghcr.io/skumanager/onprem-runner:<commit sha>`, also tagged `latest`. Pin the commit sha in your
 runner configuration, not `latest`.
 
 Base image: Ubuntu 22.04 (from `actions-runner`). GitHub-hosted `ubuntu-*` runners may be newer.
