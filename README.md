@@ -1,4 +1,4 @@
-# ci-runner-image
+# onprem-runner
 
 A container image for self-hosted GitHub Actions runners managed by
 [Actions Runner Controller](https://github.com/actions/actions-runner-controller).
@@ -27,8 +27,8 @@ Base image: Ubuntu 22.04 (from `actions-runner`). GitHub-hosted `ubuntu-*` runne
 ## Build and check locally
 
 ```
-docker build -t ci-runner-image:local .
-./verify.sh ci-runner-image:local
+docker build -t onprem-runner:local .
+./verify.sh onprem-runner:local
 ```
 
 Every pull request builds the image and runs `verify.sh`. Pushes to `main` also publish it. Dependabot
